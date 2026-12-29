@@ -6,9 +6,9 @@
 
 Arabic-first commerce intelligence for Saudi merchants.
 
-[![Live pilot](https://img.shields.io/badge/Live-Pilot-166f54)](https://mizanflow-app.onrender.com/) [![CI](https://github.com/Mustafa-elsherif/mizanflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Mustafa-elsherif/mizanflow/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/version-0.1.0--pilot-blue) ![Private](https://img.shields.io/badge/source-private-lightgrey)
+[![Live pilot](https://img.shields.io/badge/Live-Pilot-166f54)](https://mizanflow-app.onrender.com/) [![CI](https://github.com/Mustafa-elsherif/mizanflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Mustafa-elsherif/mizanflow/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/version-0.1.0--pilot-blue) ![Licence](https://img.shields.io/badge/licence-MIT-lightgrey)
 
-[Live application](https://mizanflow-app.onrender.com/) · [Verification](docs/VERIFICATION.md) · [Pilot plan](docs/PILOT.md) · [Release notes](CHANGELOG.md) · [Security](SECURITY.md)
+[Live application](https://mizanflow-app.onrender.com/) · [Verification](docs/VERIFICATION.md) · [Release notes](CHANGELOG.md) · [Security](SECURITY.md)
 
 </div>
 
@@ -78,10 +78,10 @@ Run `npm test` with Node 20+; `pip install playwright && python -m playwright in
 
 ## Deployment and roadmap
 
-The private main branch deploys the `app/` directory as a Render static site. Builds run `npm test`. GitHub Actions verifies calculations and browser behavior.
+The main branch deploys the `app/` directory as a Render static site. Builds run `npm test`. GitHub Actions verifies calculations and browser behavior.
 
 Merchant accounts, PostgreSQL tenant storage, approved Salla/Zid OAuth, opt-in WhatsApp alerts and payments are future production gates. Proposed pricing is not live billing. No guarantee of savings or profit.
 
-## Ownership and contact
+## Licence
 
-Maintained by Mustafa Elsherif. Private commercial source; no open-source license granted. For pilot and partnership inquiries use the owner's existing business correspondence. See [security](SECURITY.md) and [pilot scope](docs/PILOT.md).
+Built by [Mustafa ElSherif](https://github.com/Mustafa-elsherif). [MIT licence](LICENSE). See [security](SECURITY.md).
